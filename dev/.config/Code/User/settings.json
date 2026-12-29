@@ -269,4 +269,5 @@
   "workbench.colorTheme": "Minimal",
   "git.openRepositoryInParentFolders": "always",
   "editor.wordWrapColumn": 79,
+  "go.toolsManagement.autoUpdate": true,
 }
