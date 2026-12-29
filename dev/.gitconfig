@@ -56,6 +56,8 @@
   # to save a few keystrokes
   br = branch -avv
   co = checkout
+  cp = cherry-pick
+
   st = status
   pretty = show --pretty=fuller
   
@@ -94,10 +96,9 @@
   cosmetics = commit -m 'Cosmetics'
   # Interactive rebase with the given number of latest commits
   reb = "!r() { git rebase -i --no-fork-point --autosquash HEAD~$1; }; r"
-  # Put the whole staging area in a fixpu commit
-  tobesquashed = commit --fixup HEAD
   ctags = "!f() { (cd $(git rev-parse --show-toplevel) && .git/hooks/gentags) ; }; f"
   amend = commit --amend
+  fixup = commit --fixup
   # Place all modifications in a WIP commit
   wip = "!f() { git add -u && git cm wip; }; f"
 
