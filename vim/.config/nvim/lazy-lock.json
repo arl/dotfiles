@@ -7,7 +7,7 @@
   "lazy.nvim": { "branch": "main", "commit": "bd97f99410c0297f142a22fed82620876ac78a49" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "nvim-tree.lua": { "branch": "master", "commit": "74803662e2e29662212f9259813db8126e2781db" },
-  "nvim-treesitter": { "branch": "main", "commit": "cd617932b93b88306d0e54dfd74b1b79e94ab17a" },
+  "nvim-treesitter": { "branch": "main", "commit": "b6bdff135aba900ead4a138fd344dc24364e5f4a" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "quick-scope": { "branch": "master", "commit": "6cee1d9e0b9ac0fbffeb538d4a5ba9f5628fabbc" },
   "vim-dirdiff": { "branch": "master", "commit": "84bc8999fde4b3c2d8b228b560278ab30c7ea4c9" },
