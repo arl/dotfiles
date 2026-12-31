@@ -217,7 +217,11 @@
     "https://go.dev": true,
     "https://*.go.dev": true,
     "https://*.sonarsource.com": true,
-    "https://*.sonarqube.com": true
+    "https://*.sonarqube.com": true,
+    "https://codeload.github.com": {
+      "approveRequest": true,
+      "approveResponse": false
+    }
   },
   "editor.formatOnSave": true,
   "[shellscript]": {
@@ -229,10 +233,11 @@
   "github.copilot.chat.githubMcpServer.enabled": true,
   "workbench.secondarySideBar.defaultVisibility": "hidden",
   "github.copilot.enable": {
-    "*": true,
+    "*": false,
     "plaintext": false,
     "markdown": false,
-    "scminput": false
+    "scminput": false,
+    "go": false
   },
   "chat.byokUtilityModelDefault": "mainAgent",
   "chat.viewSessions.orientation": "stacked",
